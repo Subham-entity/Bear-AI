@@ -55,7 +55,7 @@ bear-vqa/
 ### 1. Clone & Install Dependencies
 
 ```bash
-git clone https://github.com/<your-username>/bear-vqa.git
+git clone https://github.com/Subham-entity/bear-vqa.git
 cd bear-vqa
 pip install -r requirements.txt
 ```
