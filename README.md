@@ -66,7 +66,6 @@ Because PyTorch checkpoints are excluded from Git tracking, download the pre-tra
 
 ```bash
 mkdir -p weights
-# Option A: Download from your GitHub Release / Hugging Face Hub URL
 curl -L "https://huggingface.co/subham-entity/bear-vqa-transformer/blob/main/bear_checkpoint.pt" -o weights/bear_checkpoint.pt
 ```
 
